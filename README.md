@@ -73,7 +73,6 @@ python main.py
 - Pie Chart
 - Bar Chart
 
-(Add screenshots after uploading to GitHub.)
 
 ---
 
