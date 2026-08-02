@@ -1,4 +1,7 @@
 # 💰 Personal Expense Tracker
+![Static Badge](https://img.shields.io/badge/!%5BPython%5D(https%3A%2F%2Fimg.shields.io%2Fbadge%2FPython-3.x-blue%3Flogo%3Dpython))
+![Static Badge](https://img.shields.io/badge/!%5BGit%5D(https%3A%2F%2Fimg.shields.io%2Fbadge%2FGit-Version%2520Control-orange%3Flogo%3Dgit))
+![Static Badge](https://img.shields.io/badge/!%5BMatplotlib%5D(https%3A%2F%2Fimg.shields.io%2Fbadge%2FMatplotlib-Visualization-green))
 
 ## 📖 Overview
 
