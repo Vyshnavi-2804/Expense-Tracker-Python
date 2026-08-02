@@ -1,6 +1,10 @@
 # 💰 Personal Expense Tracker
 
-## 📖 Overview
+![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-Version_Control-F05032?logo=git&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-Data_Visualization-11557C)
+
+## 📖 Overview 
 
 The Personal Expense Tracker is a menu-driven Python application that helps users manage their daily expenses efficiently. It allows users to add, view, search, delete, and analyze expenses while storing the data permanently in a CSV file. The project also generates graphical visualizations using Matplotlib.
 
