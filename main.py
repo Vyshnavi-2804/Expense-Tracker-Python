@@ -1,4 +1,11 @@
-from expense import add_expense, view_expenses, search_expense
+from expense import (
+    add_expense,
+    view_expenses,
+    search_expense,
+    delete_expense,
+    show_statistics
+)
+from charts import generate_charts
 while True:
 
     print("=" * 40)
@@ -26,13 +33,13 @@ while True:
         search_expense()
 
     elif choice == "4":
-        print("\nDelete Expense selected")
+        delete_expense()
 
     elif choice == "5":
-        print("\nStatistics selected")
+        show_statistics()
 
     elif choice == "6":
-        print("\nCharts selected")
+        generate_charts()
 
     elif choice == "7":
         print("\nThank you for using Expense Tracker.")

@@ -86,3 +86,64 @@ def search_expense():
 
         if not found:
             print("No expense found.")
+
+def delete_expense():
+
+    description = input("Enter description to delete: ")
+
+    rows = []
+
+    deleted = False
+
+    with open("expenses.csv", "r") as file:
+
+        reader = csv.reader(file)
+
+        for row in reader:
+
+            if row[2].lower() == description.lower() and not deleted:
+                deleted = True
+                continue
+
+            rows.append(row)
+
+    with open("expenses.csv", "w", newline="") as file:
+
+        writer = csv.writer(file)
+
+        writer.writerows(rows)
+
+    if deleted:
+        print("\nExpense deleted successfully!")
+    else:
+        print("\nExpense not found.")
+
+def show_statistics():
+
+    with open("expenses.csv", "r") as file:
+
+        reader = csv.reader(file)
+
+        next(reader)
+
+        amounts = []
+
+        for row in reader:
+            amounts.append(float(row[3]))
+
+        if len(amounts) == 0:
+            print("No expenses found.")
+            return
+
+        total = sum(amounts)
+        highest = max(amounts)
+        lowest = min(amounts)
+        average = total / len(amounts)
+
+        print("\n========== EXPENSE STATISTICS ==========\n")
+
+        print(f"Total Expenses     : ₹{total:.2f}")
+        print(f"Number of Expenses : {len(amounts)}")
+        print(f"Highest Expense    : ₹{highest:.2f}")
+        print(f"Lowest Expense     : ₹{lowest:.2f}")
+        print(f"Average Expense    : ₹{average:.2f}")
